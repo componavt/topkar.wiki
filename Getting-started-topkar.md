@@ -6,14 +6,14 @@ Windows: Open file `httpd.conf`
 ```
 gvim "C:\w\Apache Software Foundation\Apache2.2\conf\httpd.conf" 
 ```
-Add the following text to `httpd.conf` (`/etc/apache2/sites-available/dictorpus.conf` in Ubuntu):
+Add the following text to `httpd.conf` (`/etc/apache2/sites-available/topkar.conf` in Ubuntu):
 ```
 <VirtualHost *:80>
-    ServerName local.dictorpus.com
+    ServerName local.topkar.com
 
     ServerAdmin webmaster@localhost
     DocumentRoot "c:/all/projects/git/topkar/public"
-    DocumentRoot "/data/all/projects/git/dictorpus/public"
+    DocumentRoot "/data/all/projects/git/topkar/public"
 
     DirectoryIndex index.php index.html index.htm
 
