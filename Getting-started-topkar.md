@@ -13,7 +13,7 @@ Add the following text to `httpd.conf` (`/etc/apache2/sites-available/topkar.con
 
     ServerAdmin webmaster@localhost
     DocumentRoot "c:/all/projects/git/topkar/public"
-    DocumentRoot "/data/all/projects/git/topkar/public"
+#    DocumentRoot "/data/all/projects/git/topkar/public"
 
     DirectoryIndex index.php index.html index.htm
 
