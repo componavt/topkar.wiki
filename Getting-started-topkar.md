@@ -27,3 +27,14 @@ Add the following text to `httpd.conf` (`/etc/apache2/sites-available/topkar.con
 	CustomLog ${APACHE_LOG_DIR}/access.log combined
 </VirtualHost>
 ```
+
+### .env  ###
+Open the folder ./topkar, 
+copy the file with settings [`.env.example`](https://github.com/componavt/topkar/blob/master/.env.example) to `.env`
+
+Replace `topkar_pass` by your password:
+```
+DB_DATABASE=topkar
+DB_USERNAME=topkar_user
+DB_PASSWORD=topkar_pass
+```
