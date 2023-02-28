@@ -38,3 +38,22 @@ DB_DATABASE=topkar
 DB_USERNAME=topkar_user
 DB_PASSWORD=topkar_pass
 ```
+
+### Grant privilegies ###
+
+Topkar works with one user in MySQL:
+  * **DB_USERNAME** can edit the database.
+
+Add this user to the MySQL database. Grant privileges at database levels. Open MySQL command-line and run commands:
+```
+mysql>
+DROP user 'topkar_user'@'localhost';
+CREATE USER 'topkar_user'@'localhost' IDENTIFIED BY 'topkar_pass';
+ALTER USER 'topkar_user'@'localhost' IDENTIFIED BY 'topkar_pass';
+GRANT SELECT, INSERT, UPDATE, CREATE, DELETE, INDEX ON topkar.* To 'topkar_user'@'localhost';
+FLUSH PRIVILEGES;
+```
+
+See [Grant privilegies](https://github.com/componavt/piwidict/wiki/Getting-started-Piwidict#grant-privilegies) in Piwidict project.
+
+If there is a problem with MySQL root password, see [this article](https://askubuntu.com/a/1065612/493153).
