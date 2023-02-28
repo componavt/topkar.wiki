@@ -57,3 +57,14 @@ FLUSH PRIVILEGES;
 See [Grant privilegies](https://github.com/componavt/piwidict/wiki/Getting-started-Piwidict#grant-privilegies) in Piwidict project.
 
 If there is a problem with MySQL root password, see [this article](https://askubuntu.com/a/1065612/493153).
+
+### Source data into database ###
+```
+mysql>
+CREATE DATABASE topkar;
+USE topkar;
+SOURCE C:/all/projects/git/toponym/topkar.addon/topkardb-20230227.sql
+```
+
+
+ 
